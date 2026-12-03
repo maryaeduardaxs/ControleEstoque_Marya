@@ -50,3 +50,7 @@ Teclado Gamer, Mouse Gamer e Headset Gamer.
 
 Mini-projeto da disciplina de Sistemas, com foco em
 Programação Orientada a Objetos e versionamento com Git e GitHub.
+## Observações
+
+O sistema funciona pelo terminal e não precisa de uma interface gráfica.
+As alterações no estoque são mantidas enquanto o programa está aberto.
